@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  font-family: Arial;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.navbar {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.navbar h1 {
+  color: #38bdf8;
+}
+
+.scan-box {
+  background: #1e293b;
+  width: 450px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.scan-box h2 {
+  margin-bottom: 20px;
+}
+
+.scan-box input {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.scan-box button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.result-card {
+  width: 700px;
+  margin: 40px auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.section ul {
+  padding-left: 20px;
+}

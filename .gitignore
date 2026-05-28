@@ -1,0 +1,50 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Database
+
+*.db
+*.sqlite3
+
+# Environment Variables
+
+.env
+
+# Reports
+
+reports/
+
+# Node Modules
+
+node_modules/
+
+# Build Files
+
+dist/
+build/
+
+# Logs
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# Mac
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
